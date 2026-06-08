@@ -1,0 +1,106 @@
+  
+
+ {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+
+header {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    position: relative;      
+    padding: 20px;
+    width: 100%;
+    background-color: rgb(135, 202, 104);
+}
+
+.nagłówek {
+    color: rgb(25, 73, 3);
+    text-align: center;
+    margin: 0;
+}
+
+
+nav {
+    position: absolute;      
+    left: 40px;              
+    top: 50%;                
+    transform: translateY(-50%); 
+}
+
+nav ul {
+    display: flex;
+    list-style: none;        
+    gap: 25px;               
+    margin: 0;
+    padding: 0;
+    .link-button{
+            display:inline-block;
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(25, 73, 3);
+            color: rgb(135, 202, 104);
+            text-decoration: none;
+            padding: 5px;
+            margin: 5px;
+            transition-duration: 0.3s;
+        }
+
+        .link-button:hover{
+            background-color: rgb(135, 202, 104);
+            color: rgb(25, 73, 3);
+            transition-duration: 0.3s;
+        }
+}
+
+nav a {
+    color: rgb(25, 73, 3);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+main {
+    display: flex;
+    align-items: center;    
+    justify-content: center; 
+    gap: 50px;              
+    padding: 60px 40px;     
+    max-width: 1200px;      
+    margin: 0 auto;         
+}
+
+img {
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgb(25, 73, 3);
+}
+
+.about_me {
+    font-size: 22px;        
+    line-height: 1.6;       
+    color: rgb(25, 73, 3);  
+    max-width: 500px;       
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #c5e9ba;
+    width: 100%;
+    background-color: rgb(25, 73, 3);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
